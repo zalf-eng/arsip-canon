@@ -11,7 +11,6 @@ tags: [tokoh, zaman-kuno, dewa]
 > [!info]- Hubungan
 > - Keturunan kacaunya: penghuni [[1 - Zaman Pertama (Kekacauan)|Zaman Pertama]]
 > - [[3 - Aurmir|Aurmir]] (dewa pertama yang lahir bukan dari kehendaknya)
-> - Lihat juga kosmologi tambahan: [[1 - Aturan Kanon Kosmologi]]
 
 ## Ringkasan
 - Original Creator; sumber semua kekuatan Beyonder

@@ -117,7 +117,6 @@ tags: [tokoh, zaman-kuno, dewa]
 - [LOTM Wiki – Church of the Earth Mother](https://lordofthemysteries.fandom.com/wiki/Church_of_the_Earth_Mother)
 - [LOTM Wiki – Lilith's Ring](https://lordofthemysteries.fandom.com/wiki/Lilith%27s_Ring)
 - [LOTM Wiki – Demoness Pathway/Misc](https://lordofthemysteries.fandom.com/wiki/Demoness_Pathway/Misc)
-- [CoI Bab 1150 – Mysteries](https://novelfull.com/lord-of-mysteries-2-circle-of-inevitability/chapter-1150-chapter-1150-mysteries.html)
 
 ## Catatan
 - Hanya memuat fakta yang dinyatakan wiki atau teks novel. Dugaan wiki (misalnya siapa yang membantu Lilith menyamar) sengaja tidak dimasukkan.
