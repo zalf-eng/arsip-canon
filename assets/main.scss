@@ -1,0 +1,70 @@
+---
+---
+
+@import "minima";
+
+.callout {
+  border: 1px solid #d8dde3;
+  border-left: 4px solid #6b7c93;
+  border-radius: 4px;
+  background: #f7f9fb;
+  padding: 0.6em 1em;
+  margin: 0 0 1em;
+
+  > :last-child { margin-bottom: 0; }
+
+  &.abstract { border-left-color: #2a7ae2; }
+  &.info     { border-left-color: #0f9d8a; }
+  &.note     { border-left-color: #8a6d3b; }
+}
+
+.callout-judul {
+  font-weight: 700;
+  font-size: 1.1em;
+  margin-bottom: 0.4em;
+}
+
+details.callout > summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style-position: outside;
+  margin-left: 1em;
+}
+
+details.callout[open] > summary { margin-bottom: 0.5em; }
+
+.peringatan-spoiler,
+.batas-spoiler {
+  border-radius: 4px;
+  padding: 0.6em 1em;
+  margin: 0 0 1em;
+  > :last-child { margin-bottom: 0; }
+}
+
+.peringatan-spoiler {
+  background: #fff4e5;
+  border: 1px solid #f0b46b;
+}
+
+.batas-spoiler {
+  background: #eef5ff;
+  border: 1px solid #9cc2f0;
+}
+
+.belum-ada {
+  color: #8a8f98;
+  font-style: italic;
+  cursor: help;
+}
+
+.kembali {
+  margin-top: 2em;
+  font-size: 0.9em;
+}
+
+table {
+  border-collapse: collapse;
+  margin-bottom: 1em;
+  th, td { border: 1px solid #d8dde3; padding: 0.3em 0.6em; }
+  th { background: #f0f3f6; }
+}

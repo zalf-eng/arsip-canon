@@ -1,0 +1,20 @@
+title: Arsip Canon
+description: Kamus penggemar berbahasa Indonesia untuk dunia karya fiksi, dimulai dari Lord of the Mysteries. Situs penggemar, tidak resmi.
+lang: id
+url: "https://zalf-eng.github.io"
+baseurl: "/arsip-canon"
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+header_pages:
+  - lotm/index.md
+  - tentang.md
+exclude:
+  - scripts
+  - README.md
+  - LICENSE-KONTEN.md
